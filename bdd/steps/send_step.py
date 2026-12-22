@@ -61,7 +61,8 @@ def step_create_send_notification(context, dp_identifiers, installments_size=1):
         i += 1
 
     notification_request = NotificationRequest(organization_id=org_info.id, pago_pa_int_mode=pagopa_int_mode,
-                                               sender_denomination=org_info.name, recipients=recipients)
+                                               sender_denomination=org_info.name,
+                                               sender_tax_id=org_info.fiscal_code, recipients=recipients)
 
     send_token = get_send_token(org_info=org_info, traceparent=context.traceparent)
     context.send_token = send_token
