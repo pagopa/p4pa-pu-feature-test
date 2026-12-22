@@ -103,7 +103,7 @@ class NotificationRequest:
     physical_communication_type: str = 'AR_REGISTERED_LETTER'
     subject: str = "P4PA feature-test subject"
     sender_denomination: str = None
-    sender_tax_id: str = '00000000018'
+    sender_tax_id: str = None
     amount_cents: int = 0
     payment_expiration_date: str = (datetime.now() + timedelta(days=3)).strftime('%Y-%m-%d')
     taxonomy_code: str = '030101P'
